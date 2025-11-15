@@ -1,0 +1,202 @@
+{
+  "main": {
+    "id": "69e4e6912fc5a871",
+    "type": "split",
+    "children": [
+      {
+        "id": "8e534d6c14a6c69b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "697da17d81a24501",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Backend/Design Patterns/Microservices/Microservice.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "003688a1842cf06a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Backend/Security/Security.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a04e4f68f8df29d5",
+    "type": "split",
+    "children": [
+      {
+        "id": "eae6c2ddbdacaa4a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b4a2dd4ccc05f073",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "43e28d28802c9480",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "jwt",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "0c4cb27e3fa24a48",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 226.5
+  },
+  "right": {
+    "id": "e73568a460ea714b",
+    "type": "split",
+    "children": [
+      {
+        "id": "2d16b954bfa1fba2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cb3abfa5bcccf240",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Backend/Design Patterns/Microservices/Microservice.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              }
+            }
+          },
+          {
+            "id": "ea1b236077cccf30",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Backend/Design Patterns/Microservices/Microservice.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              }
+            }
+          },
+          {
+            "id": "a8069b3f92aab111",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "644c46af18266b8b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Backend/Design Patterns/Microservices/Microservice.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false
+    }
+  },
+  "active": "697da17d81a24501",
+  "lastOpenFiles": [
+    "Backend/Security/Security.md",
+    "Backend/Design Patterns/Microservices/Microservice.md",
+    "Backend/Backend Designs.md",
+    "Network/API.md",
+    "Backend/Design Patterns/BFF.md",
+    "Backend/Design Patterns/Microservices",
+    "Backend/Docker.md",
+    "Backend/Containers.md",
+    "Network/API vs SDK.md",
+    "Network/REST.md",
+    "Network/WebApp Network Protocols.md",
+    "Backend/Database/Database - intro.md",
+    "Project Docs/Personal Website Docs/Backend APIs.md",
+    "Backend/Database",
+    "Github/Github-Sync.md",
+    "Github/Repo SSH.md",
+    "index.md",
+    "Obsidian Tutorial.md",
+    "FrontEnd/Web App types/Rendering Patterns/SSR.md",
+    "FrontEnd/Web App types/SPA.md",
+    "FrontEnd/JS/React Notes/React.md",
+    "Project Docs/PASA APP Research/WEB APP.md",
+    "FrontEnd/Web App types",
+    "Project Docs/Personal Website Docs",
+    "FrontEnd/Web App types/Rendering Patterns/Rendering Patterns.md",
+    "Project Docs/PASA APP Research/Challenges.md",
+    "Project Docs/PASA APP Research/In View Diagram.md",
+    "FrontEnd/Assets/Pasted image 20240515152015.png",
+    "FrontEnd/Web App types/Rendering Patterns",
+    "Project Docs",
+    "Backend/Security",
+    "Backend/Design Patterns",
+    "API Gateway.md",
+    "FrontEnd/HTML/Open Graph.md",
+    "FrontEnd/JS/JS Basics.md",
+    "FrontEnd/HTML/Elements",
+    "FrontEnd/HTML/Accessiblity/Untitled",
+    "Untitled.canvas"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "main": {
+    "id": "69e4e6912fc5a871",
+    "type": "split",
+    "children": [
+      {
+        "id": "e32ca399758d9f11",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d3496f7044674c94",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "03-Application-Architecture/Backend/DevOps/DevOps.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DevOps"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a04e4f68f8df29d5",
+    "type": "split",
+    "children": [
+      {
+        "id": "eae6c2ddbdacaa4a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b4a2dd4ccc05f073",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "43e28d28802c9480",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "nat gate",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0c4cb27e3fa24a48",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 235.5
+  },
+  "right": {
+    "id": "e73568a460ea714b",
+    "type": "split",
+    "children": [
+      {
+        "id": "2d16b954bfa1fba2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cb3abfa5bcccf240",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "03-Application-Architecture/Network/AWS-Basics/AWS SAA-C03(Solutions Architect Associate)/02-API.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 02-API"
+            }
+          },
+          {
+            "id": "ea1b236077cccf30",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "a8069b3f92aab111",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "644c46af18266b8b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {},
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      },
+      {
+        "id": "91bf4e4bae9b07dd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0ac13bfda0abe6ce",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "03-Application-Architecture/Network/AWS-Basics/AWS SAA-C03(Solutions Architect Associate)/02-API.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.640413756499183,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph of 02-API"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "graph:Open graph view": false,
+      "switcher:Open quick switcher": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "templater-obsidian:Templater": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "terminal:Open terminal": false
+    }
+  },
+  "active": "d3496f7044674c94",
+  "lastOpenFiles": [
+    "03-Application-Architecture/Backend/DevOps/Containers.md",
+    "03-Application-Architecture/Backend/DevOps/DevOps.md",
+    "03-Application-Architecture/Backend/Backend.md",
+    "03-Application-Architecture/03-Application-Architecture.md",
+    "02-Hobbies/Design/Design.md",
+    "02-Hobbies/02-Hobbies.md",
+    "05-Project-Docs/05-Project-Docs.md",
+    "Obsidian/Obsidian.md",
+    "01-Life/Procrastination Skillsets/Procrastination Skillsets.md",
+    "01-Life/01-Life.md",
+    "03-Application-Architecture/FrontEnd/FrontEnd.md",
+    "04-Tools/04-Tools.md",
+    "04-Tools/Github/Github.md",
+    "05-Project-Docs/MacOS Rice/MacOS Rice.md",
+    "Obsidian/Obsidian Tutorial.md",
+    "01-Life/--01-Life.md",
+    "01-Life/Procrastination Skillsets/--Procrastination Skillsets.md",
+    "04-Tools/Leetcode/Leetcode.md",
+    "04-Tools/Leetcode/DSA/DSA.md",
+    "04-Tools/Leetcode/DSA/Data-Structures/HashMaps.md",
+    "03-Application-Architecture/Network/Networking-Basics/Protocols/00-Protocol Models0/TCP,IP-Model&Layers/TCP,IP-Model&Layers.md",
+    "03-Application-Architecture/Network/Networking-Basics/Protocols/Transport-Layer-Protocols0/Transport-Layer-Protocols0.md",
+    "03-Application-Architecture/Network/Networking-Basics/Protocols/Network-Layer-Protocols0/Network-Layer-Protocols0.md",
+    "03-Application-Architecture/Network/Networking-Basics/Protocols/Application-Layer-Protocol0/Application-Layer-Protocol0.md",
+    "03-Application-Architecture/Network/Networking-Basics/Protocols/00-Protocol Models0/00-Protocol Models0.md",
+    "03-Application-Architecture/FrontEnd/01-Frameworks/React/Hooks/Hooks.md",
+    "Obsidian/Excalidraw/Pasted image 20250716154651.png",
+    "03-Application-Architecture/Untitled.base",
+    "Untitled.base",
+    "05-Project-Docs/Linux Rice",
+    "05-Project-Docs/MacOS Rice",
+    "Obsidian/Excalidraw/Pasted image 20251114144020.png",
+    "Obsidian/Excalidraw/Pasted image 20251114112347.png",
+    "Untitled 1.base",
+    "Obsidian/Excalidraw/Pasted image 20251104151353.png",
+    "03-Application-Architecture/Network/AWS-Basics/AWS SAA-C03(Solutions Architect Associate)",
+    "Untitled",
+    "03-Application-Architecture/Network/AWS-Basics/AWS CLF-C02(Cloud Practitioner Certification)",
+    "05-Project-Docs/Distributed Crawler",
+    "Obsidian/Excalidraw/Pasted image 20250715145535.png",
+    "Obsidian/Excalidraw/Pasted image 20250714150647.png",
+    "Obsidian/Excalidraw/Pasted image 20250712144304.png",
+    "Obsidian/Excalidraw/Pasted image 20250703145319.png",
+    "Obsidian/Excalidraw/Pasted image 20250701153414.png",
+    "Obsidian/Excalidraw/Pasted image 20250701142223.png",
+    "03-Application-Architecture/Backend/Design-Patterns/System-Design-Examples",
+    "Untitled.canvas"
+  ]
+}

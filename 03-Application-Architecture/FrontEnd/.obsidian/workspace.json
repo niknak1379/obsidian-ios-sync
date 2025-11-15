@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "f7287c3d20a1b79b",
+    "type": "split",
+    "children": [
+      {
+        "id": "a1367ff8b4d69f99",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "db3a8eafac012823",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "HTML/Semantic-HTML.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "ce2ce77e358218ab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Network/WebApp Network Protocols.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "7f5b881243f38fee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "JS/React.js/React.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "368c36478630a7fe",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {}
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "60d4a4154e299c14",
+    "type": "split",
+    "children": [
+      {
+        "id": "c2e20f2d42e80b81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60acf3f97684f460",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "7c776baf265b8cde",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "8675524828feabc1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d980bf436cd55ca5",
+    "type": "split",
+    "children": [
+      {
+        "id": "a451de0efb7aa853",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc71cbf2b3ce27b2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "d68a5cdb013ab043",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "fceb5413a69a6b49",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "7be9de172ea2b22c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "368c36478630a7fe",
+  "lastOpenFiles": [
+    "JS/React.js/React.md",
+    "JS/ES modules.md",
+    "JS/React.js",
+    "JS/Untitled.md",
+    "Untitled.canvas",
+    "Network/WebApp Network Protocols.md",
+    "HTML/Semantic-HTML.md",
+    "JS/Event Loop.md",
+    "PASA APP Research/WEB APP.md",
+    "JS",
+    "CSS/Display/Display.md",
+    "PASA APP Research",
+    "CSS/Responsive Best Practices.md",
+    "CSS/Untitled",
+    "HTML/<dialog>.md",
+    "Network/REST API.md",
+    "CSS/Display/Display-Flex.md",
+    "CSS/Display/Display-Block.md",
+    "CSS/Display/Display-Grid.md",
+    "CSS/Display/Block.md",
+    "HTML",
+    "Accessiblity/Aria.md",
+    "Accessiblity/Accessibility.md",
+    "HTML/<img>.md",
+    "Network",
+    "Assets/Pasted image 20240515152015.png",
+    "Assets",
+    "img.md",
+    "Obsidian Tutorial.md",
+    "grid.md",
+    "Untitled 1",
+    "CSS/Display",
+    "CSS",
+    "create a link.md",
+    "Welcome.md",
+    "2024-02-08.md"
+  ]
+}

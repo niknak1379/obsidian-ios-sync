@@ -1,0 +1,30 @@
+{
+  "disableHeadlines": true,
+  "graphOverwrite": false,
+  "rootIndexFile": "index.md",
+  "autoCreateIndexFile": true,
+  "autoRenameIndexFile": true,
+  "includeFileContent": false,
+  "hideIndexFiles": false,
+  "indexFileInitText": "---\ntags: MOCs\n---\n```folder-index-content\n```",
+  "autoPreviewMode": true,
+  "sortIndexFiles": "Alphabetically",
+  "sortHeaders": "Disabled",
+  "recursiveIndexFiles": true,
+  "renderFolderBold": true,
+  "renderFolderItalic": true,
+  "useBulletPoints": false,
+  "excludeFolders": [
+    "Obsidian/Excaildraw",
+    ""
+  ],
+  "excludePatterns": [
+    "Assets",
+    "*img*",
+    "*.png"
+  ],
+  "recursionLimit": -1,
+  "headlineLimit": 6,
+  "indexFileUserSpecified": true,
+  "indexFilename": "index.md"
+}

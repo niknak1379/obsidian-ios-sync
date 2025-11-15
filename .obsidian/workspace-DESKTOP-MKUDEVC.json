@@ -1,0 +1,184 @@
+{
+  "main": {
+    "id": "69e4e6912fc5a871",
+    "type": "split",
+    "children": [
+      {
+        "id": "3cf432125d89f8b6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f173b44a336b46ea",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a04e4f68f8df29d5",
+    "type": "split",
+    "children": [
+      {
+        "id": "eae6c2ddbdacaa4a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b4a2dd4ccc05f073",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "43e28d28802c9480",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "0c4cb27e3fa24a48",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 226.5
+  },
+  "right": {
+    "id": "e73568a460ea714b",
+    "type": "split",
+    "children": [
+      {
+        "id": "2d16b954bfa1fba2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cb3abfa5bcccf240",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              }
+            }
+          },
+          {
+            "id": "ea1b236077cccf30",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              }
+            }
+          },
+          {
+            "id": "a8069b3f92aab111",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "644c46af18266b8b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {}
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "b4a2dd4ccc05f073",
+  "lastOpenFiles": [
+    "Backend/Frameworks/ExpressJS",
+    "Backend/Frameworks",
+    "FrontEnd/CSS/Display/Untitled.md",
+    "Obsidian/Templates/template.md",
+    "Obsidian/hhh.md",
+    "Obsidian/Untitled.md",
+    "FrontEnd/CSS/Display/Display.md",
+    "Obsidian/Untitled 2.md",
+    "Obsidian/Obsidian Tutorial.md",
+    "Docket.md",
+    "Project Docs/Untitled.md",
+    "FrontEnd/Web Apps/Client Side Routing.md",
+    "Obsidian/Templates",
+    "Obsidian",
+    "FrontEnd/JS/JS Basics.md",
+    "Backend/Design Patterns/General Backend Designs.md",
+    "FrontEnd/HTML/Open Graph.md",
+    "FrontEnd/CSS/Display/Display-Block.md",
+    "FrontEnd/CSS/Display/Display-Flex.md",
+    "FrontEnd/CSS/Display/Display-Grid.md",
+    "FrontEnd/CSS/Responsive Best Practices.md",
+    "FrontEnd/Web Apps/SPA.md",
+    "FrontEnd/Web Apps/Rendering Patterns/SSR.md",
+    "FrontEnd/Web Apps/Rendering Patterns/Rendering Patterns.md",
+    "Github/Repo SSH.md",
+    "Backend/Database/SQL Basics/Data Base Scaling.md",
+    "Backend/Database/SQL Basics/Optimizing.md",
+    "Backend/Database/Database.md",
+    "Backend/Database/SQL Basics/Writing.md",
+    "DSA/Algorithms",
+    "DSA/Data Structures",
+    "DSA",
+    "Backend/Caching",
+    "Backend/DevOps",
+    "Backend/Database/SQL Basics",
+    "Backend/Design Patterns/Microservices",
+    "FrontEnd/Assets/Pasted image 20240515152015.png",
+    "Untitled.canvas"
+  ]
+}
